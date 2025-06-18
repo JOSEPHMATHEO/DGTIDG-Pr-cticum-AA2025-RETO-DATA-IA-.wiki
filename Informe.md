@@ -74,11 +74,4 @@ El dashboard incluye:
 
 ---
 
-## 🖼️ Capturas de Pantalla
 
-> *(Puedes insertar imágenes aquí con la sintaxis Markdown)*
-
-```markdown
-![Panel de Filtros](images/filtros.png)
-![Gráfico de Carreras](images/carreras_barras.png)
-![Gráfico de Similitud](images/score_similitud.png)
